@@ -1,0 +1,49 @@
+p{
+    color: white;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 2em;
+    background-color: rgb(31, 29, 29);
+    outline-color:#d9feb2 ;
+}
+
+h1{ 
+    color: white;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 3em;
+    text-align: center;
+}
+
+body{
+    background: linear-gradient(#1f1d1d)
+}
+
+.bouton{
+    border: 2px solid #d9feb2;
+    border-radius: 10px ;
+    text-decoration: none;
+    text-align:center;
+}
+
+a:hover{
+    color: white;
+    text-decoration: none;
+}
+
+a{
+    text-decoration: none;
+    color: #b0d489fb;
+    text-align:center;
+}
+
+.retour{
+    text-align: right;
+    font-size: 1em;
+}
+
+.connexion{
+    text-align: right;
+    font-size: 1em;
+    border: 2px solid #d9feb2;
+    border-radius: 10px ;
+    text-decoration: none;
+}
